@@ -12,3 +12,14 @@ strings.py
 strings_con.py
 variables.py
 while_loops.py
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
