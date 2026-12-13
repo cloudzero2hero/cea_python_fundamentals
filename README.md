@@ -61,3 +61,7 @@ OR
 -	After 10 passes it will return a failed message, either requiring a change in the project name or the range of the suffixed number
 
 #### This automates the naming of S3 buckets, meaning that I no longer have to wonder about creating a globally unique name, the function does that for me with the parameters that have been set.
+
+GitHub Repo: https://medium.com/@rwstokes3/automating-globally-unique-s3-buckets-with-python-6a86b8c917a5
+
+LinkedIn: https://www.linkedin.com/in/robert-stokes-cloud/
